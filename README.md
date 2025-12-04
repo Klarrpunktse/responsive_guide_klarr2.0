@@ -40,25 +40,27 @@ $size: map-get($breakpoints, $key);
   }
 }
 ```
-Since we use desktop-first approach we need to **ALWAYS** use `(max-width: $size) {  // <-- This says "when screen is SMALLER than..."` when design får smaller size than 1440px x 900px.
+Since we use desktop-first approach we need to **ALWAYS** use `(max-width: $size) {  // <-- This says "when screen is SMALLER than..."` when design gets smaller size than 1440px x 900px.
 
 ### What are Mixins?
 
 **Mixins** are reusable code blocks in SCSS that help you write cleaner, more maintainable styles. Instead of writing the same media query syntax repeatedly, 
 you define it once in a mixin and reuse it throughout your code. This ensures consistency and makes updates easier. if you need to change a breakpoint, you only update it in one place.
 
-**EXAMPLE - SAMPLE BREAKPOINT STRUCTURE** (NOTE: these values are examples only!):
+**EXAMPLE - SAMPLE BREAKPOINT STRUCTURE** (existing breakpoints):
 
 ```scss
 // Breakpoint variables created as needed
 $breakpoints: (
-  xxs: 320px,
-  xs: 480px,
-  sm: 768px,
-  md: 1024px,
-  lg: 1280px,
-  xl: 1920px
+  xxs: 790px,
+  xs: 883px,
+  s: 969px,
+  sm: 1030px,
+  md: 1085px,
+  lg: 1200px,
+  xl: 1283px,
 );
+
 
 // Mixin that defines how breakpoints are created
 // This mixin lets you write responsive styles without repeating media query syntax
